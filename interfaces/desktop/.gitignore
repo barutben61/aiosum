@@ -1,0 +1,5 @@
+interfaces/desktop/node_modules/
+.node_modules
+.interfaces/desktop/node_modules/
+.dist
+dist

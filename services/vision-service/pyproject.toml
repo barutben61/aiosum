@@ -1,0 +1,34 @@
+[tool.poetry]
+name = "eyayos-vision-service"
+version = "0.1.0"
+description = "EyayOS Computer Vision and Image Processing Service"
+authors = ["Your Name <your.email@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.104.1"
+uvicorn = {extras = ["standard"], version = "^0.24.0"}
+opencv-python = "^4.8.1"
+pillow = "^10.1.0"
+numpy = "^1.24.0"
+torch = "^2.1.0"
+torchvision = "^0.16.0"
+transformers = "^4.35.0"
+ultralytics = "^8.0.0"
+mediapipe = "^0.10.0"
+face-recognition = "^1.3.0"
+python-multipart = "^0.0.6"
+pydantic-settings = "^2.1.0"
+python-dotenv = "^1.0.0"
+redis = "^5.0.1"
+httpx = "^0.25.0"
+scikit-image = "^0.22.0"
+face-recognition-models = "^0.3.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.3"
+black = "^23.11.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
